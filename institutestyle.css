@@ -171,4 +171,14 @@ footer {
   padding: 15px;
   margin-top: 40px;
   border-top: 3px solid #007b83;
+
+}     
+footer {
+  background-color: #004f53;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 16px;
+  margin-top: 30px;
+  border-top: 3px solid #007b83;
 }
